@@ -1,0 +1,20 @@
+{
+  "preview_only": true,
+  "frame": "base_link",
+  "target_link": "right_tl_robot_link7",
+  "note": "Illustrative stage names, not a verified customer trace. Replace each stage and null pose with confirmed wrist targets. Use one motion operation between stationary gripper events at a time; never assume a planned stop actuates anything.",
+  "operations": {
+    "load": [
+      {"name": "lift_after_grasp", "planner": "LIN", "phase": "guarded", "blend_m": 0, "xyz_m": null, "quaternion_xyzw": null},
+      {"name": "free_transfer_waypoint", "planner": "LIN", "phase": "free", "blend_m": 0, "xyz_m": null, "quaternion_xyzw": null},
+      {"name": "above_fixture", "planner": "LIN", "phase": "free", "blend_m": 0, "xyz_m": null, "quaternion_xyzw": null},
+      {"name": "seat_in_fixture", "planner": "LIN", "phase": "guarded", "blend_m": 0, "xyz_m": null, "quaternion_xyzw": null}
+    ],
+    "unload": [
+      {"name": "withdraw_holding_handle", "planner": "LIN", "phase": "guarded", "blend_m": 0, "xyz_m": null, "quaternion_xyzw": null},
+      {"name": "free_transfer_waypoint", "planner": "LIN", "phase": "free", "blend_m": 0, "xyz_m": null, "quaternion_xyzw": null},
+      {"name": "above_output", "planner": "LIN", "phase": "free", "blend_m": 0, "xyz_m": null, "quaternion_xyzw": null},
+      {"name": "lower_to_output", "planner": "LIN", "phase": "guarded", "blend_m": 0, "xyz_m": null, "quaternion_xyzw": null}
+    ]
+  }
+}

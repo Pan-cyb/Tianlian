@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<robot name="y2_m_ds_705vg_description">
+  <!-- These are vendor wrist frames, not calibrated workcell TCPs. -->
+  <group name="left_arm">
+    <chain base_link="left_tl_robot_link0" tip_link="left_tl_robot_link7"/>
+  </group>
+  <group name="right_arm">
+    <chain base_link="right_tl_robot_link0" tip_link="right_tl_robot_link7"/>
+  </group>
+  <group name="both_arms">
+    <group name="left_arm"/>
+    <group name="right_arm"/>
+  </group>
+  <!-- Adjacent vendor meshes overlap at their joint housings. -->
+  <disable_collisions link1="left_tl_robot_link0" link2="left_tl_robot_link1" reason="Adjacent"/>
+  <disable_collisions link1="left_tl_robot_link1" link2="left_tl_robot_link2" reason="Adjacent"/>
+  <disable_collisions link1="left_tl_robot_link2" link2="left_tl_robot_link3" reason="Adjacent"/>
+  <disable_collisions link1="left_tl_robot_link3" link2="left_tl_robot_link4" reason="Adjacent"/>
+  <disable_collisions link1="left_tl_robot_link4" link2="left_tl_robot_link5" reason="Adjacent"/>
+  <disable_collisions link1="left_tl_robot_link5" link2="left_tl_robot_link6" reason="Adjacent"/>
+  <disable_collisions link1="left_tl_robot_link6" link2="left_tl_robot_link7" reason="Adjacent"/>
+  <disable_collisions link1="left_tl_robot_link7" link2="left_camera_link" reason="Adjacent"/>
+  <disable_collisions link1="right_tl_robot_link0" link2="right_tl_robot_link1" reason="Adjacent"/>
+  <disable_collisions link1="right_tl_robot_link1" link2="right_tl_robot_link2" reason="Adjacent"/>
+  <disable_collisions link1="right_tl_robot_link2" link2="right_tl_robot_link3" reason="Adjacent"/>
+  <disable_collisions link1="right_tl_robot_link3" link2="right_tl_robot_link4" reason="Adjacent"/>
+  <disable_collisions link1="right_tl_robot_link4" link2="right_tl_robot_link5" reason="Adjacent"/>
+  <disable_collisions link1="right_tl_robot_link5" link2="right_tl_robot_link6" reason="Adjacent"/>
+  <disable_collisions link1="right_tl_robot_link6" link2="right_tl_robot_link7" reason="Adjacent"/>
+  <disable_collisions link1="right_tl_robot_link7" link2="right_camera_link" reason="Adjacent"/>
+</robot>

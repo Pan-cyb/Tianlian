@@ -1,0 +1,35 @@
+{
+  "id": "y2m_right_table_edge_reference_20261208",
+  "purpose": "Reference measurement only. Not a motion target or a collision-checked standby pose.",
+  "operator_observation": "The nearby table edge is below the right arm end, and the tabletop extends ahead.",
+  "joint_state": {
+    "topic": "/tl_driver/current_joint_states",
+    "stamp": "2026-12-08T16:24:44.177+08:00",
+    "names": [
+      "right_tl_robot_joint1",
+      "right_tl_robot_joint2",
+      "right_tl_robot_joint3",
+      "right_tl_robot_joint4",
+      "right_tl_robot_joint5",
+      "right_tl_robot_joint6",
+      "right_tl_robot_joint7"
+    ],
+    "positions_rad": [1.25060181, -0.40167527, 0.52342301, -1.85837968, 1.356051, 1.07827307, 0.0]
+  },
+  "driver_end_pose": {
+    "topic": "/tl_driver/armright/end_pose",
+    "stamp": "2026-12-08T16:24:44.181+08:00",
+    "frame_id": "right_tl_robot_link0",
+    "position_m": [-0.047638815085159804, -0.33910003064381955, 0.3263174109724782],
+    "orientation_xyzw": [0.12215944065982146, 0.7961391329323181, -0.44952329425744153, -0.38622319970632774],
+    "calibrated_tool_tip": false
+  },
+  "sampling": {
+    "duration_s": 5,
+    "distinct_joint_samples": 1129,
+    "distinct_pose_samples": 1130,
+    "max_joint_peak_to_peak_deg": 0.004807,
+    "max_translation_distance_from_saved_pose_m": 0.00001671,
+    "absolute_stamp_difference_ms": 4.1525
+  }
+}

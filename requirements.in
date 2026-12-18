@@ -1,0 +1,8 @@
+# Runtime and pre-verified build prerequisites for the DFKI source release.
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.9.4
+pytransform3d==3.18.0
+cython==3.0.12
+setuptools==79.0.1
+wheel==0.45.1

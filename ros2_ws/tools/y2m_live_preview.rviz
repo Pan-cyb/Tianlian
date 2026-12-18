@@ -1,0 +1,51 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Plane Cell Count: 12
+      Cell Size: 0.25
+    - Class: rviz_default_plugins/RobotModel
+      Name: Live Robot (TF)
+      Enabled: true
+      Alpha: 0.50
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+        History Policy: Keep Last
+        Depth: 1
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+    - Class: moveit_rviz_plugin/Trajectory
+      Name: Preview Only
+      Enabled: true
+      Robot Description: robot_description
+      Trajectory Topic: /tianlian_preview/display_path
+      Loop Animation: false
+      Show Trail: true
+      Robot Alpha: 0.75
+  Global Options:
+    Fixed Frame: base_link
+    Background Color: 38; 45; 53
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 3.0
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0.65
+      Pitch: 0.45
+      Yaw: -0.78
+Window Geometry:
+  Width: 1050
+  Height: 790

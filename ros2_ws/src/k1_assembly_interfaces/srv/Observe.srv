@@ -1,0 +1,15 @@
+# target: workpiece, fixture, feeder, or camera_health. Always fresh, no cache.
+string target
+uint16 frames
+float32 timeout_s
+# Optional pixel search region for checking the same previously observed part.
+# All zeros uses the configured full workpiece search region.
+int32[4] roi_xywh
+---
+bool success
+string error_code
+string message
+k1_assembly_interfaces/Observation observation
+# Shared-host immutable files, with hashes and provenance in snapshot_json.
+string artifact_dir
+string snapshot_json

@@ -1,0 +1,18 @@
+{
+  "calibration_id": null,
+  "reference_frame": "y2m_board",
+  "target_frame": "base_link",
+  "target_link": "right_tl_robot_link7",
+  "note": "T_A_B maps B coordinates into A; translations are metres. Do not use K1 extrinsics, nominal gripper base transforms, or the single 145 mm estimate as verified calibration. Verification flags record independent physical checks, not automatic certification.",
+  "T_base_board_m": null,
+  "T_wrist_tcp_m": null,
+  "tcp_orientation_board_xyzw_at_zero_yaw": null,
+  "keypoint_plane_z_m": null,
+  "pregrasp_clearance_m": null,
+  "verification": {
+    "base_board": false,
+    "wrist_tcp": false,
+    "grasp_orientation": false,
+    "keypoint_plane": false
+  }
+}

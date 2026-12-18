@@ -1,0 +1,11 @@
+{
+  "source": "k1_src_1125/src plus the later B settings explicitly confirmed in this chat",
+  "required_site_checks": [
+    "A sizes are historical seeds from the successful 20261125_103024_743186 cycle: part 51x72x30 mm in the new +Y-long frame; fixture 105x122x40 mm. Verify dimensions and grasp-to-body-centre offset before commissioning.",
+    "A grasp/release heights imply placed part bottom at table+28 mm. Old unload pickup at table+25 mm is below that part model. A unload remains configured=false until measured.",
+    "B fastening teaching and unload geometry were never supplied; they remain configured=false.",
+    "Workspace limits are an explicit initial envelope, not a new measured calibration. Check before commissioning.",
+    "Calibration, one YOLO26n Pose weight and all four teaching files are bundled under k1_assembly/data. Only the Linux GPU venv must be recreated; no old camera folder is used.",
+    "The tool-equipped URDF comes from the original k1_ws_1124 backup. Its conservative table collision envelope differs from the physical table_z_mm=-330 reference; verify this explicitly."
+  ]
+}

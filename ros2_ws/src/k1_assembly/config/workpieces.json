@@ -1,0 +1,721 @@
+{
+  "schema_version": 1,
+  "workpieces": {
+    "A": {
+      "id": "A",
+      "workflow": [
+        "pick_place",
+        "fasten_cycle",
+        "unload"
+      ],
+      "startup": {
+        "open_gripper": true
+      },
+      "part": {
+        "class_id": 0,
+        "class_name": "workpiece_a",
+        "size_mm": [
+          51.0,
+          72.0,
+          30.0
+        ],
+        "observation_height_mm": 30.0,
+        "physical_wide_axis_sign": 1,
+        "body_center_from_grasp_xy_mm": [
+          0.0,
+          0.0
+        ]
+      },
+      "fixture": {
+        "tag": {
+          "dictionary": "DICT_4X4_50",
+          "marker_size_mm": 30.0,
+          "min_edge_px": 16.0,
+          "max_reprojection_rms_px": 1.5,
+          "max_edge_size_error_ratio": 0.2,
+          "max_plane_fit_rms_mm": 2.0,
+          "marker_id": 8,
+          "axes": "printed_x_down_y_right",
+          "fixture_center_in_tag_mm": [
+            -32.5,
+            42.5,
+            0.0
+          ],
+          "height_above_table_mm": 40.0
+        },
+        "collision": {
+          "kind": "box",
+          "size_mm": [
+            105.0,
+            122.0,
+            40.0
+          ]
+        }
+      },
+      "pick_place": {
+        "grasp_height_mm": 10.0,
+        "release_height_mm": 40.0,
+        "hover_tip_z_mm": -220.0,
+        "placement_offset_world_xy_mm": [
+          -13.0,
+          -2.5
+        ],
+        "wide_end_world_yaw_deg": 0.0,
+        "velocity_scale": 0.2,
+        "descent_velocity_scale": 0.1,
+        "speed_multipliers": {
+          "approach": 2.0,
+          "grasp": 2.0,
+          "place": 2.0,
+          "return_home": 2.0
+        },
+        "grasp_offset_toward_wide_mm": 0.0,
+        "motion_limits": {
+          "approach": {
+            "velocity_scale": 0.4,
+            "acceleration_scale": 0.4,
+            "jerk_scale": 1.0
+          },
+          "grasp": {
+            "velocity_scale": 0.2,
+            "acceleration_scale": 0.2,
+            "jerk_scale": 1.0
+          },
+          "lift": {
+            "velocity_scale": 0.4,
+            "acceleration_scale": 0.4,
+            "jerk_scale": 1.0
+          },
+          "transfer": {
+            "velocity_scale": 0.4,
+            "acceleration_scale": 0.4,
+            "jerk_scale": 1.0
+          },
+          "release": {
+            "velocity_scale": 0.2,
+            "acceleration_scale": 0.2,
+            "jerk_scale": 1.0
+          },
+          "retreat": {
+            "velocity_scale": 0.4,
+            "acceleration_scale": 0.4,
+            "jerk_scale": 1.0
+          },
+          "return_home": {
+            "velocity_scale": 0.4,
+            "acceleration_scale": 0.4,
+            "jerk_scale": 1.0
+          }
+        }
+      },
+      "fastening": {
+        "configured": false,
+        "standby_file": null,
+        "align_descent_mm": 5.0,
+        "drive_descent_mm": 5.0,
+        "pulse_s": {
+          "stroke1": 1.0,
+          "stroke2": 1.0,
+          "screw_load": 1.0,
+          "rod_retract": 1.0
+        },
+        "settle_s": 0.2,
+        "velocity_scale": 0.03,
+        "descent_velocity_scale": 0.015,
+        "speed_multiplier": 1.0,
+        "motion_limits": {
+          "standby_move": {
+            "velocity_scale": 0.03,
+            "acceleration_scale": 0.03,
+            "jerk_scale": 1.0
+          },
+          "monitor_standby_move": {
+            "velocity_scale": 0.03,
+            "acceleration_scale": 0.03,
+            "jerk_scale": 1.0
+          },
+          "monitor_standby_return": {
+            "velocity_scale": 0.03,
+            "acceleration_scale": 0.03,
+            "jerk_scale": 1.0
+          },
+          "monitor_move": {
+            "velocity_scale": 0.03,
+            "acceleration_scale": 0.03,
+            "jerk_scale": 1.0
+          },
+          "align_descend": {
+            "velocity_scale": 0.015,
+            "acceleration_scale": 0.015,
+            "jerk_scale": 1.0
+          },
+          "drive_screw": {
+            "velocity_scale": 0.03,
+            "acceleration_scale": 0.03,
+            "jerk_scale": 1.0
+          },
+          "lift_raise": {
+            "velocity_scale": 0.03,
+            "acceleration_scale": 0.03,
+            "jerk_scale": 1.0
+          }
+        }
+      },
+      "unload": {
+        "configured": false,
+        "pickup_height_mm": 25.0,
+        "pickup_offset_world_xy_mm": [
+          -10.0,
+          0.0
+        ],
+        "approach_clearance_mm": 80.0,
+        "lift_mm": 50.0,
+        "translate_world_xy_mm": [
+          150.0,
+          150.0
+        ],
+        "release_height_mm": 15.0,
+        "retreat_mm": 50.0,
+        "velocity_scale": 0.2,
+        "descent_velocity_scale": 0.1,
+        "speed_multipliers": {
+          "unload_approach": 1.5,
+          "unload_grasp": 1.5,
+          "unload_lift": 1.5,
+          "unload_transfer": 1.5,
+          "unload_release": 1.5,
+          "unload_retreat": 1.5
+        },
+        "motion_limits": {
+          "unload_approach": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "unload_grasp": {
+            "velocity_scale": 0.15000000000000002,
+            "acceleration_scale": 0.15000000000000002,
+            "jerk_scale": 1.0
+          },
+          "unload_lift": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "unload_transfer": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "unload_release": {
+            "velocity_scale": 0.15000000000000002,
+            "acceleration_scale": 0.15000000000000002,
+            "jerk_scale": 1.0
+          },
+          "unload_retreat": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "return_home": {
+            "velocity_scale": 0.4,
+            "acceleration_scale": 0.4,
+            "jerk_scale": 1.0
+          }
+        }
+      },
+      "regrasp": {
+        "configured": true,
+        "staging_offset_world_xy_mm": [
+          60.0,
+          300.0
+        ],
+        "staging_yaw_world_deg": 0.0,
+        "release_clearance_mm": 2.0,
+        "retreat_mm": 60.0,
+        "keypoints": [
+          "grasp",
+          "narrow",
+          "wide"
+        ],
+        "tilt_angles_deg": [
+          0.0,
+          15.0,
+          -15.0,
+          30.0,
+          -30.0,
+          45.0,
+          -45.0
+        ],
+        "tilt_axes": [
+          "x",
+          "y"
+        ],
+        "grasp_heights_mm": [
+          10.0,
+          20.0,
+          20.0
+        ],
+        "speed_multipliers": {
+          "regrasp_start_return": 1.5,
+          "relay_approach": 1.5,
+          "relay_grasp": 1.5,
+          "relay_lift": 1.5,
+          "relay_transfer": 1.5,
+          "relay_release": 1.5,
+          "relay_retreat": 1.5,
+          "regrasp_approach": 1.5,
+          "regrasp_grasp": 1.5,
+          "regrasp_lift": 1.5,
+          "regrasp_transfer": 1.5,
+          "regrasp_release": 1.5,
+          "regrasp_retreat": 1.5,
+          "regrasp_final_return": 1.5
+        },
+        "tilted_transfer_mode": "staging_regrasp",
+        "velocity_scale": 0.2,
+        "descent_velocity_scale": 0.1,
+        "motion_limits": {
+          "regrasp_start_return": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "relay_approach": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "relay_grasp": {
+            "velocity_scale": 0.15000000000000002,
+            "acceleration_scale": 0.15000000000000002,
+            "jerk_scale": 1.0
+          },
+          "relay_lift": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "relay_transfer": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "relay_release": {
+            "velocity_scale": 0.15000000000000002,
+            "acceleration_scale": 0.15000000000000002,
+            "jerk_scale": 1.0
+          },
+          "relay_retreat": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "regrasp_approach": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "regrasp_grasp": {
+            "velocity_scale": 0.15000000000000002,
+            "acceleration_scale": 0.15000000000000002,
+            "jerk_scale": 1.0
+          },
+          "regrasp_lift": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "regrasp_transfer": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "regrasp_release": {
+            "velocity_scale": 0.15000000000000002,
+            "acceleration_scale": 0.15000000000000002,
+            "jerk_scale": 1.0
+          },
+          "regrasp_retreat": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "regrasp_final_return": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          }
+        }
+      }
+    },
+    "B": {
+      "id": "B",
+      "workflow": [
+        "pick_place",
+        "fasten_cycle",
+        "unload"
+      ],
+      "startup": {
+        "open_gripper": true
+      },
+      "part": {
+        "class_id": 1,
+        "class_name": "workpiece_b",
+        "size_mm": [
+          62.0,
+          80.0,
+          144.0
+        ],
+        "observation_height_mm": 130.0,
+        "physical_wide_axis_sign": -1,
+        "body_center_from_grasp_xy_mm": [
+          0.0,
+          0.0
+        ]
+      },
+      "fixture": {
+        "tag": {
+          "dictionary": "DICT_4X4_50",
+          "marker_size_mm": 30.0,
+          "min_edge_px": 16.0,
+          "max_reprojection_rms_px": 1.5,
+          "max_edge_size_error_ratio": 0.2,
+          "max_plane_fit_rms_mm": 2.0,
+          "marker_id": 3,
+          "axes": "printed_x_right_y_up",
+          "fixture_center_in_tag_mm": [
+            37.5,
+            -51.5,
+            0.0
+          ],
+          "height_above_table_mm": 40.0
+        },
+        "collision": {
+          "kind": "mesh",
+          "size_mm": [
+            105.0,
+            133.0,
+            38.5798319463
+          ],
+          "file": "fixture_b.stl",
+          "sha256": "1a29a6e1deee8f52b77d70027859d7eaa5c09256f9706366b06cdd1cab60a270"
+        }
+      },
+      "pick_place": {
+        "placement_tilt_angle_deg": 7.5,
+        "grasp_height_mm": 115.0,
+        "release_height_mm": 142.0,
+        "hover_tip_z_mm": -150.0,
+        "placement_offset_world_xy_mm": [
+          -2.5,
+          -2.0
+        ],
+        "wide_end_world_yaw_deg": 0.0,
+        "velocity_scale": 0.2,
+        "descent_velocity_scale": 0.1,
+        "speed_multipliers": {
+          "approach": 1.5,
+          "grasp": 2.0,
+          "place": 1.5,
+          "return_home": 1.5
+        },
+        "grasp_offset_toward_wide_mm": 0.0,
+        "motion_limits": {
+          "approach": {
+            "velocity_scale": 1.0,
+            "acceleration_scale": 1.0,
+            "jerk_scale": 1.0
+          },
+          "grasp": {
+            "velocity_scale": 1.0,
+            "acceleration_scale": 1.0,
+            "jerk_scale": 1.0
+          },
+          "lift": {
+            "velocity_scale": 1.0,
+            "acceleration_scale": 1.0,
+            "jerk_scale": 1.0
+          },
+          "transfer": {
+            "velocity_scale": 1.0,
+            "acceleration_scale": 1.0,
+            "jerk_scale": 1.0
+          },
+          "release": {
+            "velocity_scale": 1.0,
+            "acceleration_scale": 1.0,
+            "jerk_scale": 1.0
+          },
+          "retreat": {
+            "velocity_scale": 1.0,
+            "acceleration_scale": 1.0,
+            "jerk_scale": 1.0
+          },
+          "return_home": {
+            "velocity_scale": 1.0,
+            "acceleration_scale": 1.0,
+            "jerk_scale": 1.0
+          }
+        }
+      },
+      "fastening": {
+        "configured": true,
+        "standby_file": "teaching/right/B/standby.json",
+        "align_descent_mm": 57.0,
+        "drive_descent_mm": 8.0,
+        "after_drive_lift_mm": 20.0,
+        "pulse_s": {
+          "stroke1": 0.5,
+          "stroke2": 0.5,
+          "screw_load": 1.0,
+          "rod_retract": 0.5
+        },
+        "settle_s": 0.2,
+        "screwdriver_on_min_s": 0.5,
+        "drive_hold_roles": [
+          "rod_retract"
+        ],
+        "velocity_scale": 0.3,
+        "descent_velocity_scale": 0.07,
+        "speed_multipliers": {
+          "align_descend": 2.0,
+          "drive_screw": 3.0
+        },
+        "speed_scales": {
+          "drive_screw": 0.1
+        },
+        "speed_multiplier": 1.0,
+        "motion_limits": {
+          "standby_move": {
+            "velocity_scale": 0.3,
+            "acceleration_scale": 0.3,
+            "jerk_scale": 1.0
+          },
+          "monitor_standby_move": {
+            "velocity_scale": 0.3,
+            "acceleration_scale": 0.3,
+            "jerk_scale": 1.0
+          },
+          "monitor_standby_return": {
+            "velocity_scale": 0.3,
+            "acceleration_scale": 0.3,
+            "jerk_scale": 1.0
+          },
+          "monitor_move": {
+            "velocity_scale": 0.3,
+            "acceleration_scale": 0.3,
+            "jerk_scale": 1.0
+          },
+          "align_descend": {
+            "velocity_scale": 0.14,
+            "acceleration_scale": 0.14,
+            "jerk_scale": 1.0
+          },
+          "drive_screw": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "lift_raise": {
+            "velocity_scale": 0.3,
+            "acceleration_scale": 0.3,
+            "jerk_scale": 1.0
+          }
+        }
+      },
+      "unload": {
+        "configured": true,
+        "pickup_height_mm": 130.0,
+        "pickup_offset_world_xy_mm": [
+          0.0,
+          0.0
+        ],
+        "release_height_mm": 115.0,
+        "velocity_scale": 0.2,
+        "descent_velocity_scale": 0.2,
+        "speed_multipliers": {
+          "unload_approach": 1.0,
+          "unload_grasp": 2.0,
+          "unload_lift": 2.0,
+          "unload_transfer": 1.5,
+          "unload_release": 2.0,
+          "unload_retreat": 1.0
+        },
+        "hover_tip_z_mm": -150.0,
+        "output_offset_world_xy_mm": [
+          100.0,
+          100.0
+        ],
+        "max_output_bottom_clearance_mm": 10.0,
+        "motion_limits": {
+          "unload_approach": {
+            "velocity_scale": 0.2,
+            "acceleration_scale": 0.2,
+            "jerk_scale": 1.0
+          },
+          "unload_grasp": {
+            "velocity_scale": 0.4,
+            "acceleration_scale": 0.4,
+            "jerk_scale": 1.0
+          },
+          "unload_lift": {
+            "velocity_scale": 0.4,
+            "acceleration_scale": 0.4,
+            "jerk_scale": 1.0
+          },
+          "unload_transfer": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "unload_release": {
+            "velocity_scale": 0.4,
+            "acceleration_scale": 0.4,
+            "jerk_scale": 1.0
+          },
+          "unload_retreat": {
+            "velocity_scale": 0.2,
+            "acceleration_scale": 0.2,
+            "jerk_scale": 1.0
+          },
+          "return_home": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          }
+        }
+      },
+      "regrasp": {
+        "configured": true,
+        "staging_offset_world_xy_mm": [
+          130.0,
+          108.0
+        ],
+        "staging_yaw_world_deg": 0.0,
+        "release_clearance_mm": 2.0,
+        "retreat_mm": 60.0,
+        "keypoints": [
+          "grasp"
+        ],
+        "tilt_angles_deg": [
+          0.0,
+          15.0,
+          -15.0,
+          30.0,
+          -30.0,
+          45.0,
+          -45.0,
+          60.0,
+          -60.0,
+          75.0,
+          -75.0,
+          90.0,
+          -90.0
+        ],
+        "tilt_axes": [
+          "x",
+          "y"
+        ],
+        "speed_multipliers": {
+          "regrasp_start_return": 1.5,
+          "relay_approach": 1.5,
+          "relay_grasp": 1.5,
+          "relay_lift": 1.5,
+          "relay_transfer": 1.5,
+          "relay_release": 1.5,
+          "relay_retreat": 1.5,
+          "regrasp_approach": 1.5,
+          "regrasp_grasp": 1.5,
+          "regrasp_lift": 1.5,
+          "regrasp_transfer": 1.5,
+          "regrasp_release": 1.5,
+          "regrasp_retreat": 1.5,
+          "regrasp_final_return": 1.5
+        },
+        "grasp_heights_by_keypoint_mm": {
+          "grasp": [
+            110.0
+          ]
+        },
+        "second_grasp_height_mm": 120.0,
+        "tilted_transfer_mode": "staging_regrasp",
+        "approach_distance_limit_mm": 150.0,
+        "velocity_scale": 0.2,
+        "descent_velocity_scale": 0.1,
+        "motion_limits": {
+          "regrasp_start_return": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "relay_approach": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "relay_grasp": {
+            "velocity_scale": 0.15000000000000002,
+            "acceleration_scale": 0.15000000000000002,
+            "jerk_scale": 1.0
+          },
+          "relay_lift": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "relay_transfer": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "relay_release": {
+            "velocity_scale": 0.15000000000000002,
+            "acceleration_scale": 0.15000000000000002,
+            "jerk_scale": 1.0
+          },
+          "relay_retreat": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "regrasp_approach": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "regrasp_grasp": {
+            "velocity_scale": 0.15000000000000002,
+            "acceleration_scale": 0.15000000000000002,
+            "jerk_scale": 1.0
+          },
+          "regrasp_lift": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "regrasp_transfer": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "regrasp_release": {
+            "velocity_scale": 0.15000000000000002,
+            "acceleration_scale": 0.15000000000000002,
+            "jerk_scale": 1.0
+          },
+          "regrasp_retreat": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          },
+          "regrasp_final_return": {
+            "velocity_scale": 0.30000000000000004,
+            "acceleration_scale": 0.30000000000000004,
+            "jerk_scale": 1.0
+          }
+        }
+      }
+    }
+  }
+}

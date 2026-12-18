@@ -1,0 +1,73 @@
+{
+  "id": "y2m_right_fixture_seated_reference_20261208",
+  "purpose": "右臂放件落座参考；不是已校准的 TCP、治具坐标系或可直接执行的运动目标。",
+  "operator_observation": "右夹爪夹着工件，工件已放在治具上。开度参考值为 400。",
+  "joint_state": {
+    "topic": "/tl_driver/current_joint_states",
+    "stamp": "2026-12-08T19:51:34.137133884+08:00",
+    "names": [
+      "right_tl_robot_joint1",
+      "right_tl_robot_joint2",
+      "right_tl_robot_joint3",
+      "right_tl_robot_joint4",
+      "right_tl_robot_joint5",
+      "right_tl_robot_joint6",
+      "right_tl_robot_joint7"
+    ],
+    "positions_rad": [0.83750557, -1.37167843, 0.44414736, -1.66675192, -0.60997308, 1.21217282, 1.29833497]
+  },
+  "driver_end_pose": {
+    "topic": "/tl_driver/armright/end_pose",
+    "stamp": "2026-12-08T19:51:34.141020811+08:00",
+    "frame_id": "right_tl_robot_link0",
+    "position_m": [-0.11739435951437838, -0.3758139521894249, 0.0879941902020353],
+    "orientation_xyzw": [0.005931740991268704, 0.7084707773783387, -0.7057095026356714, 0.0028407638863662044],
+    "calibrated_tool_tip": false
+  },
+  "base_link_corroboration": {
+    "source": "再次采样，用同时间戳 TF 将右臂驱动末端位姿换算到 base_link；不是上方原始样本的直接换算。",
+    "stamp": "2026-12-08T19:52:36.329786220+08:00",
+    "frame_id": "base_link",
+    "position_m": [0.6549857346574097, -0.15550691859084878, 0.8240331277332154],
+    "orientation_xyzw": [0.003270708734507458, 0.7086413700655929, 0.0054855927346239486, 0.7055399488110383],
+    "driver_position_delta_from_first_sample_m": 0.000012359858318919655,
+    "below_existing_wrist_z_min_m": 0.0420788722667846
+  },
+  "gripper": {
+    "name": "right_jaw",
+    "hardware_id": "inspire_gripper",
+    "operator_opening_reference": 400,
+    "opening_unit": "厂家归一化开度 0–1000，非毫米",
+    "feedback_topic": "/fd_robot/manipulator/current_joint_states",
+    "feedback_stamp": "2026-12-08T19:51:34.109706247+08:00",
+    "opening": 400,
+    "opening_minmax": [400, 400],
+    "diagnostic_topic": "/fd_robot/manipulator/gripper_status",
+    "diagnostic_stamp": "2026-12-08T19:51:33.924712501+08:00",
+    "diagnostic_opening": 400,
+    "follow_target": 400,
+    "status": 4,
+    "status_text": "正在夹取",
+    "error_code": 0,
+    "current_raw": 0,
+    "grasp_confirmed_by_feedback": false,
+    "measured_grip_force_n": null
+  },
+  "body_feedback": {
+    "topic": "/joint_states",
+    "stamp": "2026-12-08T19:51:34.131408168+08:00",
+    "torso_lift_joint_m": 0.000454399996669963,
+    "head_joint1_rad": -0.001745329238474369,
+    "head_joint2_rad": 0.43284162878990173
+  },
+  "sampling": {
+    "duration_s": 5.02,
+    "distinct_arm_joint_samples": 1092,
+    "distinct_end_pose_samples": 1093,
+    "distinct_opening_samples": 137,
+    "max_joint_peak_to_peak_deg": 0.006179349820487099,
+    "max_end_translation_delta_m": 0.00003971169186349585,
+    "absolute_joint_pose_stamp_difference_ms": 3.886927
+  },
+  "write_scope": "只读采样；没有发送夹爪或机械臂指令，没有写入机器人预设或修改边界。"
+}

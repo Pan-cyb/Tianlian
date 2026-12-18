@@ -1,0 +1,35 @@
+{
+  "id": "y2m_right_table_right_near_reference_20261208",
+  "purpose": "Reference measurement only. Not a motion target, verified reach limit or collision-checked standby pose.",
+  "operator_observation": "The right arm is at the rightmost, near-table position observed during this setup.",
+  "joint_state": {
+    "topic": "/tl_driver/current_joint_states",
+    "stamp": "2026-12-08T16:27:30.757+08:00",
+    "names": [
+      "right_tl_robot_joint1",
+      "right_tl_robot_joint2",
+      "right_tl_robot_joint3",
+      "right_tl_robot_joint4",
+      "right_tl_robot_joint5",
+      "right_tl_robot_joint6",
+      "right_tl_robot_joint7"
+    ],
+    "positions_rad": [1.18513199, -0.29581861, 0.52872003, -1.28177068, 1.31178127, 0.9565493, 0.0]
+  },
+  "driver_end_pose": {
+    "topic": "/tl_driver/armright/end_pose",
+    "stamp": "2026-12-08T16:27:30.758+08:00",
+    "frame_id": "right_tl_robot_link0",
+    "position_m": [-0.07532304516221548, -0.367110088798662, 0.5182602332697326],
+    "orientation_xyzw": [-0.2594128625743754, -0.6150460799085604, 0.6743733649040494, 0.31566414276580573],
+    "calibrated_tool_tip": false
+  },
+  "sampling": {
+    "duration_s": 5,
+    "distinct_joint_samples": 1105,
+    "distinct_pose_samples": 1104,
+    "max_joint_peak_to_peak_deg": 0.010299,
+    "max_translation_distance_from_saved_pose_m": 0.00004258,
+    "absolute_stamp_difference_ms": 0.0762
+  }
+}

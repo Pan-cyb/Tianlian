@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "base_frame": "base_link",
+  "table_z_mm": -330.0,
+  "table_object_id": "table",
+  "cycle_timeout_s": 1800.0,
+  "arms": {
+    "left": {
+      "group_name": "jaka_k1_arm_l",
+      "joint_names": [
+        "rb1_j1",
+        "rb1_j2",
+        "rb1_j3",
+        "rb1_j4",
+        "rb1_j5",
+        "rb1_j6",
+        "rb1_j7"
+      ],
+      "other_joint_prefix": "rb2_j",
+      "tool_link": "rb1_tip",
+      "controller_action": "/jaka_k1_arm_l_controller/follow_joint_trajectory",
+      "touch_links": [
+        "rb1_tip",
+        "rb1_tool",
+        "rb1_link7"
+      ],
+      "gripper_prefix": "/left_gripper",
+      "home_file": "teaching/left/home.json",
+      "workspace_mm": [
+        [
+          0.0,
+          -700.0,
+          -330.0
+        ],
+        [
+          850.0,
+          700.0,
+          700.0
+        ]
+      ],
+      "fixture_contact_links": [
+        "rb1_tip",
+        "rb1_tool"
+      ]
+    },
+    "right": {
+      "group_name": "jaka_k1_arm_r",
+      "joint_names": [
+        "rb2_j1",
+        "rb2_j2",
+        "rb2_j3",
+        "rb2_j4",
+        "rb2_j5",
+        "rb2_j6",
+        "rb2_j7"
+      ],
+      "other_joint_prefix": "rb1_j",
+      "tool_link": "rb2_link7",
+      "controller_action": "/jaka_k1_arm_r_controller/follow_joint_trajectory",
+      "touch_links": [
+        "rb2_tip",
+        "rb2_tool",
+        "rb2_link7"
+      ],
+      "gripper_prefix": null,
+      "home_file": "teaching/right/home.json",
+      "workspace_mm": [
+        [
+          0.0,
+          -700.0,
+          -330.0
+        ],
+        [
+          850.0,
+          700.0,
+          700.0
+        ]
+      ],
+      "fixture_contact_links": [
+        "rb2_link7",
+        "rb2_screwdriver"
+      ]
+    }
+  },
+  "execution": {
+    "velocity_scale": 0.05,
+    "acceleration_scale": 0.05,
+    "trajectory_speed_multiplier": 1.0,
+    "unload_stage_speedup": 1.0,
+    "stage_interval_s": 1.0,
+    "position_tolerance_mm": 2.0,
+    "orientation_tolerance_deg": 2.0,
+    "joint_start_tolerance_rad": 0.02,
+    "target_age_limit_s": 2.0,
+    "gripper_open": 1000.0,
+    "gripper_close": 0.0,
+    "gripper_open_feedback_min": 990.0,
+    "gripper_contact_feedback_range": [
+      5.0,
+      995.0
+    ],
+    "gripper_contact_status_values": [
+      2.0
+    ],
+    "joint_goal_planning": {
+      "max_attempts": 5,
+      "valid_candidates": 3
+    },
+    "joint_linear_sample_rad": 0.3,
+    "joint_linear_speed_rad_s": 0.1,
+    "joint_linear_max_wrist_rate_deg_s": 30.0
+  },
+  "relay": {
+    "node_name": "io808_relay_node",
+    "host": "192.168.10.1",
+    "port": 28899,
+    "slave_id": 17,
+    "socket_timeout": 0.25,
+    "state_rate_hz": 3.0,
+    "state_timeout_s": 1.0,
+    "tool_hold_s": 60.0,
+    "channels": {
+      "stroke1": 1,
+      "stroke2": 2,
+      "screw_load": 3,
+      "rod_retract": 4,
+      "screwdriver": 5
+    }
+  },
+  "perception": {
+    "image_topic": "/camera/camera/color/image_raw",
+    "optical_frame": "camera_color_optical_frame",
+    "intrinsics_file": "calibration/main_camera/intrinsics.yaml",
+    "extrinsic_directory": "calibration/main_camera",
+    "yolo_weights": "models/workpiece_yolo26n_pose.pt",
+    "yolo_weights_sha256": "fb4b72d9b6358477c710c5b9d85731cbd1d97ece23db58475b1dcfb5ae746e08",
+    "yolo_python": "runtime/.venv/bin/python",
+    "yolo_device": 0,
+    "yolo_confidence": 0.5,
+    "yolo_keypoint_confidence": 0.7,
+    "yolo_min_axis_px": 12,
+    "yolo_image_size": [
+      640,
+      480
+    ],
+    "yolo_box_margin_px": 5,
+    "roi_xywh": [
+      0,
+      0,
+      500,
+      420
+    ]
+  }
+}

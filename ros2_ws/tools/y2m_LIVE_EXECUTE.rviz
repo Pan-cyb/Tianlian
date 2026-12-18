@@ -1,0 +1,50 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Plane Cell Count: 12
+      Cell Size: 0.25
+    - Class: moveit_rviz_plugin/MotionPlanning
+      Name: LIVE HARDWARE - Execute moves the robot
+      Enabled: true
+      Robot Description: robot_description
+      Planning Scene Topic: /monitored_planning_scene
+      Planning Request:
+        Planning Group: armleft_group
+        Query Start State: false
+        Query Goal State: true
+      Planning Metrics:
+        Show Joint Torques: false
+      Scene Robot:
+        Robot Alpha: 0.8
+      Planned Path:
+        Loop Animation: false
+        Trajectory Topic: /display_planned_path
+      Velocity_Scaling_Factor: 0.05
+      Acceleration_Scaling_Factor: 0.05
+  Global Options:
+    Fixed Frame: base_link
+    Background Color: 60; 37; 33
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 3.0
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0.65
+      Pitch: 0.45
+      Yaw: -0.78
+Window Geometry:
+  Width: 1200
+  Height: 820

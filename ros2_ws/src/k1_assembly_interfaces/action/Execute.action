@@ -1,0 +1,12 @@
+# left: left_cycle; task: left_cycle/full_cycle. execute=false is no motion.
+string command
+bool execute
+string arguments_json
+---
+bool success
+string error_code
+string message
+string report_json
+---
+string stage
+string detail

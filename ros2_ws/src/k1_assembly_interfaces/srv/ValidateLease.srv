@@ -1,0 +1,7 @@
+# Internal coordinator check; direct arm clients cannot interleave a full cycle.
+string token
+string side
+string command
+---
+bool valid
+string message

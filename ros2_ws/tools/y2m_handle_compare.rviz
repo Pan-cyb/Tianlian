@@ -1,0 +1,43 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Base Grid
+      Enabled: true
+      Cell Size: 0.25
+      Plane Cell Count: 12
+    - Class: moveit_rviz_plugin/Trajectory
+      Name: Baseline - Stop at Waypoints
+      Enabled: true
+      Robot Description: robot_description
+      Trajectory Topic: /y2m_compare/baseline_preview
+      Loop Animation: false
+      Show Trail: true
+      Robot Alpha: 0.65
+    - Class: moveit_rviz_plugin/Trajectory
+      Name: Pilz - Blended Waypoints
+      Enabled: true
+      Robot Description: robot_description
+      Trajectory Topic: /y2m_compare/pilz_preview
+      Loop Animation: false
+      Show Trail: true
+      Robot Alpha: 0.65
+  Global Options:
+    Fixed Frame: base_link
+    Background Color: 35; 43; 54
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Select
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 2.35
+      Focal Point:
+        X: 0.40
+        Y: -0.25
+        Z: 0.85
+      Pitch: 0.42
+      Yaw: -0.90

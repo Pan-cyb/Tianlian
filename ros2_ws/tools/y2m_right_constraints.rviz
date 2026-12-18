@@ -1,0 +1,59 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Plane Cell Count: 12
+      Cell Size: 0.25
+    - Class: moveit_rviz_plugin/MotionPlanning
+      Name: LIVE RIGHT ARM - Check Path Constraints
+      Enabled: true
+      Robot Description: robot_description
+      Planning Scene Topic: /monitored_planning_scene
+      Planning Request:
+        Planning Group: armright_group
+        Query Start State: false
+        Query Goal State: true
+      Scene Robot:
+        Robot Alpha: 0.8
+      Planned Path:
+        Loop Animation: false
+        Trajectory Topic: /display_planned_path
+      Velocity_Scaling_Factor: 0.05
+      Acceleration_Scaling_Factor: 0.05
+      MoveIt_Use_Cartesian_Path: false
+      MoveIt_Allow_Replanning: false
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Reference Planes - Visual Only
+      Enabled: true
+      Topic:
+        Value: /tianlian_preview/right_boundary
+        Depth: 1
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+  Global Options:
+    Fixed Frame: base_link
+    Background Color: 48; 37; 32
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 2.7
+      Focal Point:
+        X: 0.40
+        Y: -0.25
+        Z: 0.85
+      Pitch: 0.42
+      Yaw: -0.90
+Window Geometry:
+  Width: 1200
+  Height: 820

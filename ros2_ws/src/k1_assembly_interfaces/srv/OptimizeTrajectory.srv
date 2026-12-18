@@ -1,0 +1,15 @@
+trajectory_msgs/JointTrajectory trajectory
+moveit_msgs/RobotState start_state
+moveit_msgs/PlanningScene scene
+string group_name
+float64 velocity_scale
+float64 acceleration_scale
+float64 jerk_scale
+bool optimize
+float64 source_velocity_cap
+float64 source_minimum_duration_s
+---
+bool success
+string message
+trajectory_msgs/JointTrajectory trajectory
+string metrics_json

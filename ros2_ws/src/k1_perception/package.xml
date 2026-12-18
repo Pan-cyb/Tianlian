@@ -1,0 +1,20 @@
+<package format="3">
+  <name>k1_perception</name>
+  <version>1.0.0</version>
+  <description>Profile-driven K1 assembly</description>
+  <maintainer email="maintainer@example.com">K1 assembly maintainers</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>k1_assembly</exec_depend>
+  <exec_depend>k1_assembly_interfaces</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-scipy</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

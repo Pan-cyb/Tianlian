@@ -1,0 +1,19 @@
+{
+  "id": "automatic_loading_trial_20261209",
+  "model": "outputs/y2m_ik_audit_20261209_182659/robot_description.xml",
+  "tip_model": "outputs/y2m_ik_audit_20261209_182659/modeled_fingertip.json",
+  "fixture_reference": "docs/y2m_right_fixture_seated_reference_20261208.json",
+  "camera_candidate": "outputs/y2m_handeye_session_20261209/offline_fit_002/candidate.json",
+  "vision_reference": "outputs/y2m_hover_retry_20261209_181853/precheck.json",
+  "weights": "outputs/y2m_b_pose_pilot_20261208_run2/train/weights/best.pt",
+  "weights_sha256": "eeaa3ac6211b0e83e3c372b3f57be97b71fe53146d547234039b29849f3814cd",
+  "yolo_python": "outputs/y2m_yolo_runtime/bin/python",
+  "plane_z_m": 0.8083999739510359,
+  "hover_clearance_m": 0.12,
+  "pick_forward_offset_m": 0.02,
+  "fixture_offset_base_m": [-0.02, -0.015, 0.0],
+  "reference_target": "outputs/y2m_hover_retry_20261209_181853/target.json",
+  "planning_attempts": 5,
+  "planning_time_s": 30.0,
+  "note": "本轮成功试验参数：一次定位后工件不动；抓取朝向按YOLO平面角度相对成功参考绕base_link Z旋转。高度是经验平面，248.25mm是模型指尖参考，外参仍是候选；不是任意6D抓取标定。"
+}

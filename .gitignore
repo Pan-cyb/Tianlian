@@ -1,0 +1,48 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.mplconfig/
+
+# Editors and operating-system metadata
+.idea/
+.vscode/
+.DS_Store
+*~
+
+# Generated reports, captures, and local datasets
+/output/
+/outputs/
+/data/
+*.bag
+*.db3
+*.mcap
+*.log
+
+# ROS and colcon build products
+**/build/
+**/install/
+**/log/
+
+# Vendor workspace and hardware-specific assets
+/fd_ws/
+/ros2_ws/src/y2_m_ds_705vg_description/
+/ros2_ws/src/k1_assembly/assets/
+/ros2_ws/src/k1_assembly/data/
+
+# Models, packaged dependencies, and binary geometry
+*.deb
+*.engine
+*.onnx
+*.pt
+*.pth
+*.stl
+*.tar
+*.tar.gz
+*.whl
+*.zip
